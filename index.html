@@ -691,6 +691,31 @@ footer{border-radius:48px 48px 0 0;margin-top:-1px}
 @keyframes arUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.tooth,.tooth .lb{transition:none!important}.ar-card.go{animation:none!important}}
 
+/* 院長・スタッフ：コンパクト（1画面に収める） */
+#staff{padding:52px 0 56px}
+#staff .eyebrow{margin-bottom:2px}
+#staff .sec-title{margin-bottom:0!important}
+.dr{grid-template-columns:200px 1fr;gap:34px;align-items:center;margin-top:16px}
+.dr-photo{max-width:200px;box-shadow:0 0 0 6px rgba(255,255,255,.85),0 14px 30px rgba(10,27,46,.12)}
+.dr-role{margin:0 0 4px;padding:0 12px;font-size:.74rem}
+.dr-name{font-size:1.45rem;margin:0 0 8px}
+.dr-name small{display:inline;margin:0 0 0 12px;font-size:.78rem}
+.dr-body p{margin:0 0 8px}
+.dr-list{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 10px}
+.dr-list li{padding:5px 14px 5px 32px;font-size:.9rem;border-radius:999px}
+.dr-list li::before{left:12px;width:11px;height:11px;margin-top:-5.5px;box-shadow:0 0 0 3px rgba(25,181,216,.2)}
+.dr-prof{margin:8px 0 0;padding:8px 16px;display:flex;flex-wrap:wrap;gap:2px 26px;border-radius:14px}
+.dr-prof div{display:flex;gap:10px}
+.st-title{margin:24px 0 12px;font-size:1.15rem}
+.st-grid{gap:16px}
+.st{grid-template-columns:84px 1fr;gap:16px;padding:14px 18px;border-radius:22px;align-items:center}
+.st-photo{box-shadow:0 0 0 3px #e6f7fb}
+.st-body .dr-role{margin-bottom:2px}
+.st-to{margin:0 0 2px}
+.st-body p{font-size:.92rem;margin:0 0 2px}
+@media(max-width:900px){.dr{grid-template-columns:150px 1fr;gap:20px;align-items:start}.dr-photo{max-width:150px}}
+@media(max-width:700px){.dr{grid-template-columns:1fr;gap:12px}.dr-photo{max-width:150px;margin-inline:0}.st-grid{grid-template-columns:1fr}.st{grid-template-columns:70px 1fr;gap:12px;padding:12px 14px}}
+
 /* reveal */
 .js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
 .js .rv.in{opacity:1;transform:none}
